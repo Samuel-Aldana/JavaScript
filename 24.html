@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<script>
+function prom(numeros) {
+    let suma = 0;
+
+    for (const numero of numeros) {
+        suma += numero;
+    }
+    return suma / numeros.length;
+}
+const valores = [10, 20, 30, 40, 50];
+
+console.log(prom(valores));
+</script>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<script>
+    const carrito = {
+        productos: [
+    {
+        producto: "Arroz",
+        precio: 10000,
+        cantidad: "1lb"
+    },
+    {
+        producto: "Papa",
+        precio: 5000,
+        cantidad: "2kg"
+    },
+    {
+        producto: "Frijol",
+        precio: 8000,
+        cantidad: "1kg"
+    },
+],
+        mostrarCarrito() {
+        console.log("Su carrito contiene:");
+        let total = 0;
+        for (const producto of this.productos) {
+            console.log(`${producto.producto} - ${producto.cantidad} - $${producto.precio}`);
+            total += producto.precio;
+        }
+        console.log(`Su valor a pagar es: $${total}`);
+    }  
+};
+carrito.mostrarCarrito();
+</script>
