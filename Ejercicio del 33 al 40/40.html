@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<script>
+function validarFormulario(nombre, correo) {
+
+    if (nombre === "") {
+        throw new Error("El nombre no puede estar vacío.");
+    }
+
+    if (!correo.includes("@")) {
+        throw new Error("El correo no es válido.");
+    }
+
+    return "Formulario válido.";
+}
+
+try {
+    console.log(validarFormulario("Samuel", "samuel@gmail.com"));
+} catch (error) {
+    console.log(error.message);
+}
+
+try {
+    console.log(validarFormulario("", "samuel@gmail.com"));
+} catch (error) {
+    console.log(error.message);
+}
+
+try {
+    console.log(validarFormulario("Samuel", "samuelgmail.com"));
+} catch (error) {
+    console.log(error.message);
+}
+</script>

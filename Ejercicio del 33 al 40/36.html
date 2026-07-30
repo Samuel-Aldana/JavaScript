@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<script>
+/*function Cuenta() {
+    let saldo = 1000;
+    return {
+        depositar(cantidad) {
+            saldo += cantidad;},
+        retirar(cantidad) {
+            saldo -= cantidad;},
+        saldoacumulado() {
+            return saldo;}
+    };
+}
+const cuenta = Cuenta();
+cuenta.depositar(500);
+console.log(cuenta.saldoacumulado()); 
+cuenta.retirar(200);
+console.log(cuenta.saldoacumulado());*/ 
+    function cuentaBancaria (saldoInicial) {
+        let saldo = saldoInicial
+        return{
+            depositar:function (monto){
+                saldo=saldo+monto 
+                console.log('saldo'+saldo)
+            },
+            retirar:function(monto){
+                saldo=saldo-monto
+                console.log('saldo'-saldo)
+            }
+        }
+    }
+    const miCuenta=cuentaBancaria(200)
+    miCuenta.depositar(500)
+    miCuenta.depositar(50)
+    miCuenta.retirar(500)
+    miCuenta.retirar(50)
+</script>

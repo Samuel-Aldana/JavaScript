@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<script>
+function validarEdad(edad) {
+    if (edad < 0) {
+        throw new Error("La edad es negativa");
+    }
+
+    return edad;
+}
+
+try {
+    console.log(validarEdad(-5));
+} catch (e) {
+    console.log(e.message);
+}
+</script>

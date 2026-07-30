@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<script>    
+function cuentaID(){
+    let cuentaID = 0;
+    return function (){
+        cuentaID++;
+        return cuentaID;
+    };
+} 
+const contadorID = cuentaID();
+console.log(contadorID());
+console.log(contadorID());
+console.log(contadorID());
+console.log(contadorID());
+</script>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<script>
+
+// TypeError
+try {
+    let persona;
+    console.log(persona.nombre);
+} catch (error) {
+    console.log("TypeError:", error.message);
+}
+
+// RangeError
+try {
+    let numero = 10;
+    console.log(numero.toFixed(200));
+} catch (error) {
+    console.log("RangeError:", error.message);
+}
+
+// SyntaxError
+try {
+    eval("let x = ;");
+} catch (error) {
+    console.log("SyntaxError:", error.message);
+}
+
+</script>
